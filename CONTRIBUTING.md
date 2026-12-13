@@ -1,56 +1,31 @@
-# Contributing
+# Contributing to Organizational AGI
 
-Thanks for helping improve Awesome OPC.
+We welcome primary research, benchmarks and tools that clarify how groups of agents organize, operate and change over time. Work on management, organizational learning and human teams is useful when it motivates a specific question about agent organizations.
 
-## What Fits
+## Choose a section
 
-Good additions should directly help explain, evaluate, or build AI-enabled one-person companies.
+Use the [paper index](PAPERS.md) to find the closest research question. Give a work one primary home. If it belongs in another discussion, link to that entry or cite the same primary source in the reading guide.
 
-Strong fits include:
+For an individual-agent method, identify the organizational dependency it supports. For example, a memory study might test whether an agent can correct stale information before passing it to a colleague. State whether the study actually tests the handoff.
 
-- company-level benchmarks for real professional work, economic deliverables, business simulations, or long-horizon workplace tasks
-- function-specific agentic automation for research, product, software engineering, marketing, sales, CRM, support, finance, operations, legal, or reporting
-- GUI, browser, OS, Office, SaaS, command-line, code, data, and tool-use agents that can operate real work systems
-- multi-agent workflows that explicitly model roles, SOPs, handoffs, collaboration, or virtual-company organization
-- agent governance work on permissions, secrets, audit logs, contextual integrity, prompt injection, tool misuse, and delegated authority
-- solopreneur, nanocorp, zero-person company, one-person company, single-shareholder company, and small-business formation resources
+## Add a source
 
-## What Does Not Fit
+Use the existing table format. Link the full paper title to the proceedings, publisher, DOI, official specification or arXiv record. Use the year of that version. In the final column, give one short sentence about what the work introduces or tests. Add an official code or data link when available.
 
-Please do not add:
+| Ref. | Year | Source | Research focus |
+| --- | --- | --- | --- |
+| — | 2025 | [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) | Classifies failures in system design, coordination and verification. |
 
-- generic LLM-agent surveys without a clear company-function or work-automation mapping
-- generic prompt-engineering, chatbot, or RAG resources unless they support a concrete OPC workflow
-- broad LLM reasoning, latent-space, alignment, or model-architecture papers unless they are used in an agentic work system
-- toy multi-agent role-play demos without realistic tasks, tools, verification, or company-operation relevance
-- vendor product pages unless they contain durable technical, benchmark, market, or governance evidence
+Reference numbers belong to the indexed survey edition. Keep them stable and use a dash for new additions until a new edition assigns numbers. Check for earlier versions under other titles and identifiers before adding a row.
 
-## Entry Format
+## Describe the evidence
 
-Use the existing table style:
+- Distinguish a proposal, a controlled experiment, a simulation and monitored use.
+- Name the unit of evaluation. A single output, a coordinated workflow and a persistent organization answer different questions.
+- For an adaptation claim, specify what changed, what the baseline was and whether the study tested later tasks or new members.
+- For a numerical result, include the exact version, task set, metric, baseline and a page, table or figure locator in the pull request.
+- For publication claims, use the official proceedings or publisher record. If only a preprint is available, label it accordingly.
 
-```markdown
-| 2024/12 | [TheAgentCompany](https://arxiv.org/abs/2412.14161) | One concise sentence explaining why it matters for OPC. | [Github](https://github.com/TheAgentCompany) |
-```
+## Before opening a pull request
 
-Use `-` in the `Code` column when no public code, project page, dataset, benchmark, or report page is available.
-
-## Curation Rules
-
-- Prefer primary links: arXiv, publisher pages, official project pages, GitHub repositories, official benchmark pages, official reports, or legal/policy sources.
-- Keep descriptions short and specific: explain the company function, workflow, benchmark, or governance problem.
-- Separate real OPC/company context from agentic automation research.
-- If a paper is only indirectly relevant, explain the bridge explicitly or leave it out.
-- Use dates in `YYYY/MM` for papers and `YYYY` for reports or legal resources when no month is clear.
-- Avoid duplicate entries unless a resource belongs to a genuinely different layer and the distinction is useful.
-
-## Pull Requests
-
-Please include:
-
-- the category where the item belongs
-- why the item is relevant to OPC
-- whether code, data, a benchmark, or a project page is available
-- whether the item is a paper, benchmark, tool, report, or legal/business context resource
-
-Small focused PRs are easier to review.
+Check links, the rendered tables and navigation. Briefly explain the research question, the evidence contributed and any remaining limitation. Keep unrelated formatting or metadata changes in separate requests.
